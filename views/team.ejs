@@ -1,0 +1,17 @@
+<%- include('partials/header') %>
+
+<h2>Список учасників бригади</h2>
+
+<div class="team-list">
+    <% students.forEach(function(student) { %>
+        <div class="student-card">
+            <img src="<%= student.image %>" alt="Фото <%= student.name %>" class="avatar-small">
+            
+            <h3><%= student.name %></h3>
+            <p>Роль: <%= student.role %></p>
+            <a href="/team/<%= student.id %>">Детальніше</a>
+        </div>
+    <% }); %>
+</div>
+
+<%- include('partials/footer') %>

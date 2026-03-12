@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Саша Білий",
+    "role": "Team Lead / Full Stack Developer",
+    "skills": ["Node.js", "Express", "TypeScript", "PostgreSQL", "Prisma ORM", "Docker", "Python", "SQL"],
+    "image": "/images/student1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Студент 2",
+    "role": "Frontend Developer",
+    "skills": ["HTML5", "CSS3", "JavaScript"],
+    "image": "/images/student2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Студент 3",
+    "role": "Frontend Developer (EJS)",
+    "skills": ["EJS", "UI/UX"],
+    "image": "/images/student3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Студент 4",
+    "role": "QA / Tech Writer",
+    "skills": ["Testing", "Documentation"],
+    "image": "/images/student4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Студент 5",
+    "role": "Technical Writer",
+    "skills": ["Research", "Copywriting"],
+    "image": "/images/student5.jpg"
+  }
+]
